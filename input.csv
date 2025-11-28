@@ -1,0 +1,5 @@
+name.firstName,name.lastName,age,address.line1,address.city,gender,notes
+Nidhi,Brahmgotia,23,"Narmada Pradise, Block A","Mumbai",Female,"Loves coding"
+Pradeep,Choudhary,22,"Shanti Nagar, Block B","Bengaluru",Male,"Enjoy coding"
+Ravi,Kumar,17,"Line A, Building 5","Mumbai",Male,"Enjoys painting"
+Asha,Sharma,45,NoAddress,Delhi,Female,"Works in NASA"
